@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.rcms.rcms.securityofficer.EmergencyAlertsController"
+            prefWidth="1100.0" prefHeight="700.0">
+
+    <top>
+        <HBox style="-fx-background-color: #1f2937;" prefHeight="70">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+            <Label text="Emergency Alert Monitoring"
+                   style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;" />
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="15">
+            <padding>
+                <Insets top="30" right="30" bottom="30" left="30"/>
+            </padding>
+
+            <Label text="Active Alerts" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <ListView fx:id="alertsList" prefHeight="550"/>
+
+            <HBox spacing="15">
+                <Button text="Refresh Alerts" onAction="#refreshAlerts"/>
+                <Button text="Back to Dashboard" onAction="#backToDashboard"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
