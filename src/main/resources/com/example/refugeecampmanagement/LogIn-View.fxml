@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.refugeecampmanagement.LogInViewController">
+   <children>
+      <Button layoutX="48.0" layoutY="90.0" mnemonicParsing="false" onAction="#CampAdministratorLogInOA" text="Camp Administrator" />
+      <Button layoutX="210.0" layoutY="90.0" mnemonicParsing="false" onAction="#RefugeeRegistrationOfficerLogInOA" text="Refugee Registration Office" />
+      <Button layoutX="409.0" layoutY="90.0" mnemonicParsing="false" onAction="#MedicalOfficerLogInOA" text="Medical Officer" />
+      <Button layoutX="409.0" layoutY="135.0" mnemonicParsing="false" onAction="#FoodDistributionOfficerLogInOA" text="Food Distribution Officer " />
+      <Button layoutX="47.0" layoutY="135.0" mnemonicParsing="false" onAction="#ReliefSupplyOfficerLogInOA" text="Relief Supply Officer" />
+      <Button layoutX="206.0" layoutY="135.0" mnemonicParsing="false" onAction="#ShelterManagementOfficerLogInOA" text="Shelter Management Officer " />
+      <Button layoutX="47.0" layoutY="188.0" mnemonicParsing="false" onAction="#SecuritOfficerLogInOA" text="Security Officer" />
+      <Button layoutX="206.0" layoutY="188.0" mnemonicParsing="false" onAction="#ReportAndDataAnalysisOfficerLogInOA" text="Report and Data Analysis Officer" />
+      <TextArea layoutX="196.0" layoutY="14.0" prefHeight="47.0" prefWidth="239.0" text="LOG IN">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </TextArea>
+   </children>
+</AnchorPane>
