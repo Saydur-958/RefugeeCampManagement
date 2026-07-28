@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.rcms.rcms.securityofficer.SecurityOfficerDashboardController"
+            prefWidth="1100.0" prefHeight="700.0">
+
+    <top>
+        <HBox spacing="10" style="-fx-background-color: #1f2937;" prefHeight="70">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+            <Label text="Refugee Camp Management System - Security Officer"
+                   style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;" />
+        </HBox>
+    </top>
+
+    <left>
+        <VBox spacing="12" prefWidth="260"
+              style="-fx-background-color: #111827;">
+            <padding>
+                <Insets top="20" right="15" bottom="20" left="15"/>
+            </padding>
+
+            <Button text="Report Incident" maxWidth="Infinity" onAction="#openIncidentForm" />
+            <Button text="Incident Records" maxWidth="Infinity" onAction="#openIncidentRecords" />
+            <Button text="Update Incident Status" maxWidth="Infinity" onAction="#openUpdateIncidentStatus" />
+            <Button text="Patrol Management" maxWidth="Infinity" onAction="#openPatrolSchedule" />
+            <Button text="Emergency Alerts" maxWidth="Infinity" onAction="#openEmergencyAlerts" />
+            <Button text="Visitor Entry" maxWidth="Infinity" onAction="#openVisitorEntry" />
+            <Button text="Lost and Found" maxWidth="Infinity" onAction="#openLostAndFound" />
+            <Button text="Security Report" maxWidth="Infinity" onAction="#openSecurityReport" />
+            <Button text="Logout" maxWidth="Infinity" onAction="#logout" />
+        </VBox>
+    </left>
+
+    <center>
+        <VBox alignment="CENTER" spacing="15">
+            <Label text="Welcome, Security Officer"
+                   style="-fx-font-size: 30px; -fx-font-weight: bold;" />
+            <Label text="Choose an option from the left menu to manage camp security."
+                   style="-fx-font-size: 16px;" />
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.rcms.rcms.securityofficer.IncidentRecordsController"
+            prefWidth="1100.0" prefHeight="700.0">
+
+    <top>
+        <HBox style="-fx-background-color: #1f2937;" prefHeight="70">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+            <Label text="Incident Records"
+                   style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;" />
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="15">
+            <padding>
+                <Insets top="30" right="30" bottom="30" left="30"/>
+            </padding>
+
+            <HBox spacing="10">
+                <TextField fx:id="searchField" promptText="Incident ID or Date Range" prefWidth="400"/>
+                <Button text="Search" onAction="#searchRecords"/>
+                <Button text="Back" onAction="#backToDashboard"/>
+            </HBox>
+
+            <TableView fx:id="tableView" prefHeight="520">
+                <columns>
+                    <TableColumn text="Incident ID" prefWidth="120"/>
+                    <TableColumn text="Type" prefWidth="150"/>
+                    <TableColumn text="Location" prefWidth="180"/>
+                    <TableColumn text="Date" prefWidth="130"/>
+                    <TableColumn text="Status" prefWidth="120"/>
+                    <TableColumn text="Description" prefWidth="320"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

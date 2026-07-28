@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.rcms.rcms.reportanddataanalysisofficer.CampPerformanceController"
+            prefWidth="1100.0" prefHeight="700.0">
+
+    <top>
+        <HBox style="-fx-background-color: #1f2937;" prefHeight="70">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+            <Label text="Camp Performance Analysis"
+                   style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;" />
+        </HBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <GridPane hgap="15" vgap="15" maxWidth="650">
+                <padding>
+                    <Insets top="40" right="40" bottom="40" left="40"/>
+                </padding>
+
+                <Label text="Medical Efficiency:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="medicalField" promptText="e.g. 92" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Shelter Efficiency:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="shelterField" promptText="e.g. 88" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Food Efficiency:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="foodField" promptText="e.g. 90" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <HBox spacing="15">
+                <Button text="Generate Performance Report" onAction="#generatePerformanceReport"/>
+                <Button text="Back to Dashboard" onAction="#backToDashboard"/>
+            </HBox>
+
+            <TextArea fx:id="outputArea" prefWidth="780" prefHeight="300" promptText="Performance report output will appear here..."/>
+        </VBox>
+    </center>
+</BorderPane>
