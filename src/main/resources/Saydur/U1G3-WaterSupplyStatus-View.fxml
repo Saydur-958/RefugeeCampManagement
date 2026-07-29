@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="609.0" prefWidth="795.0" style="-fx-background-color: FDFBF7;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Saydur.U1G3_WaterSupplyStatusController">
+   <children>
+      <Text layoutX="185.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="WATER SUPPLY STATUS" wrappingWidth="438.126953125">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Text>
+      <Text layoutX="36.0" layoutY="137.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Total Daily Production:" wrappingWidth="438.126953125">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="36.0" layoutY="190.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" Total liters distributed today:" wrappingWidth="438.126953125">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="36.0" layoutY="235.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Average liters available per refugee:" wrappingWidth="438.126953125">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="36.0" layoutY="288.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Non functional Handpumps: " wrappingWidth="438.126953125">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="36.0" layoutY="352.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Open Repair Tickets:" wrappingWidth="438.126953125">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <Text layoutX="36.0" layoutY="400.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Data filter for Specific Camp:" wrappingWidth="334.126953125">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <ComboBox layoutX="343.0" layoutY="379.0" prefWidth="150.0" />
+      <Button layoutX="596.0" layoutY="501.0" mnemonicParsing="false" onAction="#U1G3_BackOA" prefHeight="71.0" prefWidth="150.0" text="Back" />
+   </children>
+</AnchorPane>

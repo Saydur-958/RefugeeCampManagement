@@ -1,5 +1,4 @@
-module com.example.refugeecampmanagement {
-
+module com.rcms.rcms {
     requires javafx.controls;
     requires javafx.fxml;
 //    requires com.example.refugeecampmanagement;
@@ -26,6 +25,8 @@ module com.example.refugeecampmanagement {
     exports com.rcms.rcms;
     exports com.rcms.rcms.securityofficer;
     exports com.rcms.rcms.reportanddataanalysisofficer;
+    exports com.example.refugeecampmanagement to javafx.graphics;
+    opens Saydur to javafx.fxml;
     exports com.example.refugeecampmanagement to javafx.graphics;
     opens Lamia to javafx.fxml;
     opens faiaz to javafx.fxml;

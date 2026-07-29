@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="755.0" prefWidth="894.0" style="-fx-background-color: FDFBF7;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Saydur.U2G1_RefugeeRegistrationOfficerDashBoardController">
+   <left>
+      <VBox prefHeight="755.0" prefWidth="298.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
+         <children>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="DASHBOARD" wrappingWidth="190.13671875">
+               <font>
+                  <Font size="32.0" />
+               </font>
+            </Text>
+            <Button mnemonicParsing="false" onAction="#U2G1OA" prefHeight="69.0" prefWidth="624.0" text="Register New Refugee Profile">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U2G2OA" prefHeight="69.0" prefWidth="339.0" text="Capture &amp; Verify Biometric Data">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U2G3OA" prefHeight="69.0" prefWidth="313.0" text="Search Existing Identity Registry">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U2G4OA" prefHeight="69.0" prefWidth="318.0" text="Issue Family Ration Tokens">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U2G5OA" prefHeight="69.0" prefWidth="360.0" text="Document Special Protection Vulnerabilities">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U2G6OA" prefHeight="69.0" prefWidth="360.0" text="Update Family Kinship Trees">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U2G7OA" prefHeight="69.0" prefWidth="360.0" text="Replace Lost Identification Cards">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U2G8OA" prefHeight="69.0" prefWidth="360.0" text="Sync Offline Registration Records">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text layoutX="131.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Register New Refugee Profile">
+               <font>
+                  <Font size="26.0" />
+               </font>
+            </Text>
+            <Text layoutX="21.0" layoutY="96.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="21.0" layoutY="132.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Age">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="21.0" layoutY="169.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Gender">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="21.0" layoutY="205.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Nationality">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="21.0" layoutY="243.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Family Size">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="20.0" layoutY="288.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Shelter Information">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="17.0" layoutY="332.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Contact Information">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <Text layoutX="20.0" layoutY="384.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Emergency Contact">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Text>
+            <TextField layoutX="79.0" layoutY="76.0" />
+            <TextField layoutX="79.0" layoutY="112.0" />
+            <TextField layoutX="131.0" layoutY="223.0" />
+            <TextField layoutX="193.0" layoutY="268.0" />
+            <TextField layoutX="193.0" layoutY="313.0" />
+            <TextField layoutX="193.0" layoutY="365.0" />
+            <TextField layoutX="131.0" layoutY="185.0" />
+            <ComboBox layoutX="90.0" layoutY="149.0" prefWidth="150.0" />
+            <Button layoutX="19.0" layoutY="423.0" mnemonicParsing="false" prefHeight="48.0" prefWidth="165.0" text="Add new Refugee " />
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>
