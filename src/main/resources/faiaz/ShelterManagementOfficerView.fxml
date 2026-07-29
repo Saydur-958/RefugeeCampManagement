@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="shelterManagementOfficerDashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="591.0" prefWidth="780.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="faiaz.ShelterManagementOfficerViewController">
+   <left>
+      <VBox prefHeight="546.0" prefWidth="165.0" style="-fx-background-color: #b3b3b3;" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#registerNewFamilyButtonOA" prefHeight="46.0" prefWidth="166.0" text="Register New Family" textAlignment="CENTER" />
+            <Button mnemonicParsing="false" onAction="#assignShelterButtonOA" prefHeight="46.0" prefWidth="165.0" text="Assign Shelter" textAlignment="CENTER" />
+            <Button mnemonicParsing="false" onAction="#transferShelterButtonOA" prefHeight="46.0" prefWidth="167.0" text="Transfer Shelter" textAlignment="CENTER" />
+            <Button mnemonicParsing="false" onAction="#removeFamilyButtonOA" prefHeight="46.0" prefWidth="166.0" text="Remove Family from Shelter" textAlignment="CENTER" wrapText="true" />
+            <Button mnemonicParsing="false" onAction="#logOutButtonOA" prefHeight="46.0" prefWidth="166.0" text="Logout" textAlignment="CENTER" wrapText="true" />
+         </children>
+      </VBox>
+   </left>
+   <top>
+      <MenuBar BorderPane.alignment="CENTER">
+        <menus>
+          <Menu mnemonicParsing="false" text="File">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Close" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Edit">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Delete" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Help">
+            <items>
+              <MenuItem mnemonicParsing="false" text="About" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+   </top>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>

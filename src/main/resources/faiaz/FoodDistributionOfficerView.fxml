@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+
+<BorderPane fx:id="foodDistributionOfficerDashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="624.0" prefWidth="748.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="faiaz.FoodDistributionOfficerViewController">
+   <top>
+      <MenuBar BorderPane.alignment="CENTER">
+        <menus>
+          <Menu mnemonicParsing="false" text="File">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Close" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Edit">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Delete" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Help">
+            <items>
+              <MenuItem mnemonicParsing="false" text="About" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+   </top>
+   <left>
+      <VBox prefHeight="597.0" prefWidth="171.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#distributeFoodButtonOA" prefHeight="41.0" prefWidth="184.0" text="Distribute Food" textAlignment="CENTER" />
+            <Button mnemonicParsing="false" onAction="#checkEntitlementButtonOA" prefHeight="41.0" prefWidth="182.0" text="Check Entitlement" textAlignment="CENTER" />
+            <Button mnemonicParsing="false" onAction="#updateStockButtonOA" prefHeight="41.0" prefWidth="171.0" text="Update Stock" textAlignment="CENTER" />
+            <Button mnemonicParsing="false" onAction="#specialFoodAllocationButtonOA" prefHeight="41.0" prefWidth="173.0" text="Special Food Allocation" textAlignment="CENTER" />
+            <Button mnemonicParsing="false" onAction="#logOutButtonOA" prefHeight="41.0" prefWidth="172.0" text="Log Out" textAlignment="CENTER" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>
