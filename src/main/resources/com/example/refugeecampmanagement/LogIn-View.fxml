@@ -5,8 +5,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.refugeecampmanagement.LogInViewController">
+<AnchorPane fx:id="mainpane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.refugeecampmanagement.LogInViewController">
    <children>
       <Button layoutX="48.0" layoutY="90.0" mnemonicParsing="false" onAction="#CampAdministratorLogInOA" text="Camp Administrator" />
       <Button layoutX="210.0" layoutY="90.0" mnemonicParsing="false" onAction="#RefugeeRegistrationOfficerLogInOA" text="Refugee Registration Office" />
