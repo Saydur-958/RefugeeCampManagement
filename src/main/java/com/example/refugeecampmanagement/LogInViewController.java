@@ -1,6 +1,10 @@
 package com.example.refugeecampmanagement;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
 
 public class LogInViewController
 {
@@ -22,6 +26,18 @@ public class LogInViewController
 
     @javafx.fxml.FXML
     public void FoodDistributionOfficerLogInOA(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/faiaz/FoodDistributionOfficerView.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            //Stage stage = new Stage();
+            Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("Food Distribution Officer");
+            stage.setScene(scene);
+            stage.show();
+        }
+        catch (Exception e){
+            e.printStackTrace();
+        }
     }
 
     @javafx.fxml.FXML
@@ -38,5 +54,17 @@ public class LogInViewController
 
     @javafx.fxml.FXML
     public void ShelterManagementOfficerLogInOA(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/faiaz/ShelterManagementOfficerView.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            //Stage stage = new Stage();
+            Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("Shelter Management Office");
+            stage.setScene(scene);
+            stage.show();
+        }
+        catch (Exception e){
+            e.printStackTrace();
+        }
     }
 }
