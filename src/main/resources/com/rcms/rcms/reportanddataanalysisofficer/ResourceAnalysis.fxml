@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.rcms.rcms.reportanddataanalysisofficer.ResourceAnalysisController"
+            prefWidth="1100.0" prefHeight="700.0">
+
+    <top>
+        <HBox style="-fx-background-color: #1f2937;" prefHeight="70">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+            <Label text="Resource Analysis"
+                   style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;" />
+        </HBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <GridPane hgap="15" vgap="15" maxWidth="650">
+                <padding>
+                    <Insets top="40" right="40" bottom="40" left="40"/>
+                </padding>
+
+                <Label text="Analysis Period:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="periodField" promptText="e.g. 2026-01 to 2026-06" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <HBox spacing="15">
+                <Button text="Analyze Resource Usage" onAction="#analyzeResources"/>
+                <Button text="Back to Dashboard" onAction="#backToDashboard"/>
+            </HBox>
+
+            <TextArea fx:id="outputArea" prefWidth="780" prefHeight="300" promptText="Resource analysis output will appear here..."/>
+        </VBox>
+    </center>
+</BorderPane>
