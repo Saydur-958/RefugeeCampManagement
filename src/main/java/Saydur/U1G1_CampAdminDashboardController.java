@@ -1,0 +1,74 @@
+package Saydur;
+
+import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Scene;
+import javafx.scene.layout.AnchorPane;
+import javafx.stage.Stage;
+
+import java.io.IOException;
+
+public class U1G1_CampAdminDashboardController
+{
+    @javafx.fxml.FXML
+    private AnchorPane U1G1_APfxid;
+
+    @javafx.fxml.FXML
+    public void initialize() {
+    }
+
+    @javafx.fxml.FXML
+    public void U1G8OA(ActionEvent actionEvent) {
+    }
+
+    @javafx.fxml.FXML
+    public void U1G7OA(ActionEvent actionEvent) {
+    }
+
+    @javafx.fxml.FXML
+    public void U1G6OA(ActionEvent actionEvent) {
+    }
+
+    @javafx.fxml.FXML
+    public void U1G5OA(ActionEvent actionEvent) {
+    }
+
+    @javafx.fxml.FXML
+    public void U1G4OA(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/Saydur/U1G4-NewShelterAllocations-View.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        //Stage stage = new Stage();
+        Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+        stage.setScene(scene);
+        stage.show();
+    }
+
+    @javafx.fxml.FXML
+    public void U1G3OA(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/Saydur/U1G3-WaterSupplyStatus-View.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        //Stage stage = new Stage();
+        Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+        stage.setScene(scene);
+        stage.show();
+    }
+
+    @javafx.fxml.FXML
+    public void U1G2OA(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/Saydur/U1G2-FoodAndSupplyInventory-View.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        //Stage stage = new Stage();
+        Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+        stage.setScene(scene);
+        stage.show();
+    }
+
+    @javafx.fxml.FXML
+    public void U1G1OA(ActionEvent actionEvent) {
+    }
+
+    @javafx.fxml.FXML
+    public void LogOutOA(ActionEvent actionEvent) {
+    }
+}

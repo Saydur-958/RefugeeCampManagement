@@ -1,6 +1,12 @@
 package com.example.refugeecampmanagement;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+
+import java.io.IOException;
 
 public class LogInViewController
 {
@@ -25,7 +31,14 @@ public class LogInViewController
     }
 
     @javafx.fxml.FXML
-    public void CampAdministratorLogInOA(ActionEvent actionEvent) {
+    public void CampAdministratorLogInOA(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/Saydur/U1G1-CampAdminDashBoard-View.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        //Stage stage = new Stage();
+        Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+        stage.setScene(scene);
+        stage.show();
+
     }
 
     @javafx.fxml.FXML

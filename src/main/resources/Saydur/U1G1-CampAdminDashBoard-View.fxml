@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="795.0" prefWidth="1075.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Saydur.U1G1_CampAdminDashboardController">
+   <left>
+      <VBox prefHeight="795.0" prefWidth="228.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
+         <children>
+            <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="DASHBOARD " wrappingWidth="234.13671875">
+               <font>
+                  <Font size="30.0" />
+               </font>
+            </Text>
+            <Button mnemonicParsing="false" onAction="#U1G1OA" prefHeight="65.0" prefWidth="262.0" text="Camp Overview Dashboard" />
+            <Button mnemonicParsing="false" onAction="#U1G2OA" prefHeight="57.0" prefWidth="260.0" text=" Food and Supply Inventory" />
+            <Button mnemonicParsing="false" onAction="#U1G3OA" prefHeight="57.0" prefWidth="288.0" text="Water Supply Status">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U1G4OA" prefHeight="65.0" prefWidth="300.0" text="New Shelter Allocations">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U1G5OA" prefHeight="72.0" prefWidth="281.0" text="Monitor Clinic Capacities">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U1G6OA" prefHeight="72.0" prefWidth="299.0" text="Assign Staff &amp;  Volunteer Shifts">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U1G7OA" prefHeight="82.0" prefWidth="327.0" text="Security Updates ">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#U1G8OA" prefHeight="100.0" prefWidth="321.0" text="Broadcast Emergency Announcements" />
+            <Button mnemonicParsing="false" onAction="#LogOutOA" prefHeight="101.0" prefWidth="249.0" text="Logout" textFill="RED">
+               <font>
+                  <Font size="47.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane fx:id="U1G1_APfxid" prefHeight="482.0" prefWidth="528.0" BorderPane.alignment="CENTER">
+         <children>
+            <TextArea layoutX="14.0" layoutY="39.0" prefHeight="47.0" prefWidth="372.0" text="Total Registered Population count:">
+               <font>
+                  <Font size="21.0" />
+               </font>
+            </TextArea>
+            <TextArea layoutX="14.0" layoutY="130.0" prefHeight="66.0" prefWidth="163.0" text="Supply Alerts:">
+               <font>
+                  <Font size="21.0" />
+               </font>
+            </TextArea>
+            <TextArea layoutX="14.0" layoutY="217.0" prefHeight="66.0" prefWidth="323.0" text="Clinic/Hospitality occupancy: ">
+               <font>
+                  <Font size="21.0" />
+               </font>
+            </TextArea>
+            <TextArea layoutX="14.0" layoutY="315.0" prefHeight="66.0" prefWidth="362.0" text="Unresolved issues &amp; emergencies:">
+               <font>
+                  <Font size="21.0" />
+               </font>
+            </TextArea>
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>
