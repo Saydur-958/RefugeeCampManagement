@@ -21,7 +21,6 @@ module com.example.refugeecampmanagement {
     opens com.example.refugeecampmanagement to javafx.fxml;
 
 
-    opens com.example.refugeecampmanagement to javafx.fxml;
     //opens com.example.refugeecampmanagement.faiaz to javafx.fxml;
 
     exports com.rcms.rcms;
