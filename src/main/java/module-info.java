@@ -27,7 +27,6 @@ module com.rcms.rcms {
     exports com.rcms.rcms.reportanddataanalysisofficer;
     exports com.example.refugeecampmanagement to javafx.graphics;
     opens Saydur to javafx.fxml;
-    exports com.example.refugeecampmanagement to javafx.graphics;
     opens Lamia to javafx.fxml;
     opens faiaz to javafx.fxml;
 
