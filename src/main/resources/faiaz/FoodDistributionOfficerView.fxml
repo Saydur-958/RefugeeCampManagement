@@ -8,7 +8,6 @@
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.VBox?>
 
-
 <BorderPane fx:id="foodDistributionOfficerDashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="624.0" prefWidth="748.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="faiaz.FoodDistributionOfficerViewController">
    <top>
       <MenuBar BorderPane.alignment="CENTER">
@@ -32,7 +31,7 @@
       </MenuBar>
    </top>
    <left>
-      <VBox prefHeight="597.0" prefWidth="171.0" BorderPane.alignment="CENTER">
+      <VBox prefHeight="597.0" prefWidth="171.0" style="-fx-background-color: #b3b3b3;" BorderPane.alignment="CENTER">
          <children>
             <Button mnemonicParsing="false" onAction="#distributeFoodButtonOA" prefHeight="41.0" prefWidth="184.0" text="Distribute Food" textAlignment="CENTER" />
             <Button mnemonicParsing="false" onAction="#checkEntitlementButtonOA" prefHeight="41.0" prefWidth="182.0" text="Check Entitlement" textAlignment="CENTER" />
