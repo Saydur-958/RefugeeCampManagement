@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Lamia.pendingreqController">
+   <children>
+      <TableView layoutY="65.0" prefHeight="200.0" prefWidth="600.0">
+        <columns>
+          <TableColumn prefWidth="75.0" text="Req ID" />
+            <TableColumn prefWidth="95.33331298828125" text="Item Name" />
+            <TableColumn prefWidth="92.66671752929688" text="Req Quantity" />
+            <TableColumn prefWidth="134.00006103515625" text="Request Source" />
+            <TableColumn prefWidth="91.99993896484375" text="Available Stock" />
+            <TableColumn prefWidth="109.99993896484375" text="Priorty" />
+        </columns>
+      </TableView>
+      <Button layoutX="132.0" layoutY="293.0" mnemonicParsing="false" text="approve" />
+      <Button layoutX="307.0" layoutY="293.0" mnemonicParsing="false" text="reject" />
+      <Button layoutX="234.0" layoutY="337.0" mnemonicParsing="false" onAction="#BackbuttonOA" text="Back" />
+   </children>
+</AnchorPane>

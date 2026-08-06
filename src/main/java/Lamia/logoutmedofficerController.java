@@ -14,7 +14,17 @@ public class logoutmedofficerController
     }
 
     @javafx.fxml.FXML
-    public void logoutbuttonOA(ActionEvent actionEvent) {
+    public void logoutbuttonOA(ActionEvent actionEvent) { try {
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/refugeecampmanagement/LogIn-View.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        //Stage stage = new Stage();
+        Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+        stage.setScene(scene);
+        stage.show();
+
+    } catch (Exception e) {
+        e.printStackTrace();
+    }
     }
 
     @javafx.fxml.FXML

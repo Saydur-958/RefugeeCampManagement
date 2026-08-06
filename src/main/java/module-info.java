@@ -12,6 +12,9 @@ module com.example.refugeecampmanagement {
 //    requires com.example.refugeecampmanagement;
 //    requires com.example.refugeecampmanagement;
 //    requires com.example.refugeecampmanagement;
+//    requires com.example.refugeecampmanagement;
+//    requires com.example.refugeecampmanagement;
+//    requires com.example.refugeecampmanagement;
 //   requires com.example.refugeecampmanagement;
 //    requires com.example.refugeecampmanagement;
 
