@@ -33,6 +33,7 @@ public class LogInViewController{
 
     @javafx.fxml.FXML
     public void ReportAndDataAnalysisOfficerLogInOA(ActionEvent actionEvent) {
+
     }
 
     @javafx.fxml.FXML
@@ -79,7 +80,6 @@ public class LogInViewController{
         } catch (Exception e) {
             e.printStackTrace();
         }
-
     }
 
     @javafx.fxml.FXML
