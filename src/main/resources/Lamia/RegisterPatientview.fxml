@@ -7,15 +7,19 @@
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Lamia.RegisterPatientController">
    <children>
-      <TextField layoutX="134.0" layoutY="54.0" />
-      <TextField layoutX="376.0" layoutY="54.0" />
-      <TextField layoutX="368.0" layoutY="111.0" />
+      <TextField fx:id="patientNameTF" layoutX="134.0" layoutY="54.0" />
+      <TextField fx:id="ageTF" layoutX="376.0" layoutY="54.0" />
+      <TextField fx:id="bloodgroupTF" layoutX="368.0" layoutY="111.0" />
       <Label layoutX="45.0" layoutY="58.0" text="patient name" />
       <Label layoutX="315.0" layoutY="49.0" text="age" />
       <Label layoutX="31.0" layoutY="115.0" text="gender" />
       <Label layoutX="286.0" layoutY="115.0" text="blood group" />
-      <TextField layoutX="103.0" layoutY="111.0" />
-      <Button layoutX="209.0" layoutY="175.0" mnemonicParsing="false" onAction="#registerbuttonOA" text="register" />
+      <TextField fx:id="genderTF" layoutX="103.0" layoutY="111.0" />
+      <Button layoutX="227.0" layoutY="229.0" mnemonicParsing="false" onAction="#registerbuttonToBinaryOA" text="register to binary" />
       <Button layoutX="235.0" layoutY="311.0" mnemonicParsing="false" onAction="#backbuttonOA" text="back" />
+      <TextField fx:id="patientIDTF" layoutX="226.0" layoutY="14.0" />
+      <Label layoutX="66.0" layoutY="18.0" text="patient ID" />
+      <Button layoutX="209.0" layoutY="187.0" mnemonicParsing="false" onAction="#registerTextfilelistOA" text="Register to text file list" />
+      <Button layoutX="251.0" layoutY="146.0" mnemonicParsing="false" onAction="#registerpatientlistOA" text="register patient to patient list" />
    </children>
 </AnchorPane>

@@ -7,16 +7,15 @@
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Lamia.medicalhistoryController">
    <children>
-      <TableView layoutX="-5.0" layoutY="130.0" prefHeight="200.0" prefWidth="620.0">
+      <TableView fx:id="medicalhistoryTV" layoutX="-5.0" layoutY="130.0" prefHeight="200.0" prefWidth="620.0">
         <columns>
-          <TableColumn prefWidth="99.33334612846375" text="patient info" />
-          <TableColumn prefWidth="79.99996185302734" text="medical hsitory" />
-            <TableColumn prefWidth="79.33332824707031" text="diagnosis" />
-            <TableColumn prefWidth="110.66671752929688" text="treatment" />
-            <TableColumn prefWidth="120.66668701171875" text="prescribed med" />
-            <TableColumn prefWidth="115.33334350585938" text="consultation date" />
+          <TableColumn fx:id="patientIDTC" prefWidth="107.99999737739563" text="patient id" />
+            <TableColumn fx:id="dignosisTC" prefWidth="140.66666412353516" text="diagnosis" />
+            <TableColumn fx:id="tretamentTC" prefWidth="172.0000457763672" text="prescribed med" />
+            <TableColumn fx:id="prescribedTC" minWidth="0.0" prefWidth="197.99996948242188" text="treatment" />
         </columns>
       </TableView>
       <Button layoutX="262.0" layoutY="345.0" mnemonicParsing="false" onAction="#backbutttonOA" text="Back" />
+      <Button layoutX="251.0" layoutY="36.0" mnemonicParsing="false" onAction="#medicalinfofrombinbuttonoA" text="clicktogetbinfromMedicalinfo" />
    </children>
 </AnchorPane>

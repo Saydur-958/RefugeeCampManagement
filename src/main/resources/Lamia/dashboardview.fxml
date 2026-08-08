@@ -10,27 +10,27 @@
    <children>
       <Label layoutX="165.0" layoutY="49.0" prefHeight="17.0" prefWidth="219.0" text="medical officer dashhboard" />
       <Label layoutX="115.0" layoutY="108.0" text="patient management" />
-      <Button layoutX="359.0" layoutY="104.0" mnemonicParsing="false" onAction="#registerpatientbuttonOA" text="registerpatient" />
-      <Button layoutX="395.0" layoutY="187.0" mnemonicParsing="false" onAction="#viewbuttonOA" text="view" />
-      <Label layoutX="111.0" layoutY="153.0" text="view medical history" />
-      <TextField layoutX="360.0" layoutY="149.0" />
-      <Label layoutX="225.0" layoutY="153.0" prefHeight="17.0" prefWidth="93.0" text=" enter patient id" />
-      <Label layoutX="83.0" layoutY="222.0" text="schedule appointment" />
-      <Button layoutX="246.0" layoutY="226.0" mnemonicParsing="false" onAction="#yesbuttonOA" text="yess" />
-      <Label layoutX="128.0" layoutY="278.0" text="record diagnosis and treatment" />
-      <Button layoutX="343.0" layoutY="274.0" mnemonicParsing="false" onAction="#diagnosisopenButtonOA" text="open" />
-      <Button layoutX="333.0" layoutY="315.0" mnemonicParsing="false" onAction="#issuedOpenbuttonOA" text="open" />
-      <Label layoutX="151.0" layoutY="319.0" text="Issue prescribed medicine" />
-      <Label layoutX="103.0" layoutY="358.0" text="monitor disease outbreak" />
-      <TextField layoutX="435.0" layoutY="354.0" />
-      <Label layoutX="265.0" layoutY="358.0" text="disease name" />
-      <DatePicker layoutX="256.0" layoutY="388.0" />
-      <DatePicker layoutX="446.0" layoutY="388.0" />
-      <Label layoutX="310.0" layoutY="413.0" text="from date" />
-      <Label layoutX="496.0" layoutY="421.0" text="to date" />
-      <Button layoutX="380.0" layoutY="426.0" mnemonicParsing="false" onAction="#outbreaksearchbuttonOA" text="outbreak search" />
+      <Button layoutX="309.0" layoutY="104.0" mnemonicParsing="false" onAction="#registerpatientbuttonOA" text="registerpatient" />
+      <Button layoutX="316.0" layoutY="187.0" mnemonicParsing="false" onAction="#viewbuttonOA" text="view" />
+      <Label layoutX="117.0" layoutY="191.0" text="view medical history" />
+      <Label layoutX="117.0" layoutY="235.0" text="schedule appointment" />
+      <Button layoutX="317.0" layoutY="231.0" mnemonicParsing="false" onAction="#yesbuttonOA" text="yess" />
+      <Label layoutX="115.0" layoutY="151.0" text="record diagnosis and treatment" />
+      <Button layoutX="315.0" layoutY="147.0" mnemonicParsing="false" onAction="#diagnosisopenButtonOA" text="open" />
+      <Button layoutX="315.0" layoutY="287.0" mnemonicParsing="false" onAction="#issuedOpenbuttonOA" text="open" />
+      <Label layoutX="107.0" layoutY="291.0" text="Issue prescribed medicine" />
+      <Label layoutX="108.0" layoutY="326.0" text="monitor disease outbreak" />
+      <TextField layoutX="234.0" layoutY="353.0" />
+      <Label layoutX="120.0" layoutY="357.0" text="disease name" />
+      <DatePicker layoutX="120.0" layoutY="392.0" />
+      <DatePicker layoutX="315.0" layoutY="392.0" />
+      <Label layoutX="192.0" layoutY="421.0" text="from date" />
+      <Label layoutX="346.0" layoutY="421.0" text="to date" />
+      <Button layoutX="439.0" layoutY="438.0" mnemonicParsing="false" onAction="#outbreaksearchbuttonOA" text="outbreak search" />
       <Button layoutX="293.0" layoutY="464.0" mnemonicParsing="false" onAction="#okbuttonOA" text="ok" />
       <Label layoutX="157.0" layoutY="468.0" text="request medical supply" />
       <Button layoutX="435.0" layoutY="477.0" mnemonicParsing="false" onAction="#logoutbuttonOA" text="log out" />
+      <Button layoutX="438.0" layoutY="104.0" mnemonicParsing="false" onAction="#viewPatientInfoButtonOA" text="View PatientInfo" />
+      <Button layoutX="409.0" layoutY="231.0" mnemonicParsing="false" onAction="#appointmentinfoview" text="appointmentInfoView" />
    </children>
 </AnchorPane>

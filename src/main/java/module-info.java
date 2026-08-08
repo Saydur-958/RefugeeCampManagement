@@ -4,15 +4,7 @@ module com.rcms.rcms {
 //    requires com.example.refugeecampmanagement;
     requires javafx.graphics;
     requires java.desktop;
-//    requires com.example.refugeecampmanagement;
-//    requires com.example.refugeecampmanagement;
-//    requires com.example.refugeecampmanagement;
-//    requires com.example.refugeecampmanagement;
-//    requires com.example.refugeecampmanagement;
-//    requires com.example.refugeecampmanagement;
-//    requires com.example.refugeecampmanagement;
-//   requires com.example.refugeecampmanagement;
-//    requires com.example.refugeecampmanagement;
+
 
     opens com.rcms.rcms to javafx.fxml;
     opens com.rcms.rcms.securityofficer to javafx.fxml;
@@ -25,9 +17,8 @@ module com.rcms.rcms {
     exports com.rcms.rcms.securityofficer;
     exports com.rcms.rcms.reportanddataanalysisofficer;
     exports com.example.refugeecampmanagement to javafx.graphics;
-    opens Saydur to javafx.fxml;
-    opens Lamia to javafx.fxml;
-    opens faiaz to javafx.fxml, javafx.base;
 
+    opens Lamia to javafx.fxml, javafx.base;
+    opens faiaz to javafx.fxml, javafx.base;
     opens Saydur to javafx.fxml, javafx.base;
 }
