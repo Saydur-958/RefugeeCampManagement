@@ -1,14 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="faiaz.UpdateStockViewController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="623.0" prefWidth="818.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="faiaz.UpdateStockViewController">
+   <children>
+      <Label layoutX="340.0" layoutY="19.0" text="Update Stock">
+         <font>
+            <Font name="Gujarati MT Bold" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="foodItemTF" layoutX="156.0" layoutY="101.0" />
+      <Label layoutX="71.0" layoutY="105.0" text="Food Item" />
+      <ComboBox fx:id="unitCB" layoutX="506.0" layoutY="148.0" prefWidth="150.0" />
+      <Label layoutX="431.0" layoutY="151.0" prefHeight="17.0" prefWidth="26.0" text="Unit" />
+      <TextField fx:id="currentStockTF" layoutX="155.0" layoutY="147.0" />
+      <Label layoutX="60.0" layoutY="152.0" text="Current Stock" />
+      <TextField fx:id="quantityTF" layoutX="512.0" layoutY="102.0" />
+      <Label layoutX="420.0" layoutY="105.0" text="Quantity" />
+      <ComboBox fx:id="operationCB" layoutX="159.0" layoutY="190.0" prefWidth="150.0" />
+      <Label layoutX="68.0" layoutY="194.0" text="Operation" />
+      <DatePicker fx:id="updateDateDP" layoutX="506.0" layoutY="198.0" prefHeight="26.0" prefWidth="169.0" />
+      <Label layoutX="407.0" layoutY="202.0" prefHeight="17.0" prefWidth="74.0" text="Update Date" textAlignment="CENTER" />
+      <TextField fx:id="sourceOrSupplierTF" layoutX="160.0" layoutY="227.0" />
+      <Label layoutX="51.0" layoutY="232.0" text="Source/ Supplier" />
+      <Button layoutX="335.0" layoutY="281.0" mnemonicParsing="false" onAction="#updateStockButtonOA" prefHeight="26.0" prefWidth="142.0" text="Update Stock" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="286.0" layoutY="331.0" mnemonicParsing="false" onAction="#loadUpdatedStockButtonOA" prefHeight="26.0" prefWidth="237.0" text="Load Updated Stock" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <TableView fx:id="updatedStockTV" layoutX="-1.0" layoutY="377.0" prefHeight="200.0" prefWidth="821.0">
+        <columns>
+          <TableColumn fx:id="itemTC" prefWidth="75.0" text="Item" />
+          <TableColumn fx:id="operationTC" prefWidth="108.4493637084961" text="Operation" />
+            <TableColumn fx:id="quantityTC" prefWidth="98.55062866210938" text="Quantity" />
+            <TableColumn fx:id="unitTC" prefWidth="117.89335632324219" text="Unit" />
+            <TableColumn fx:id="currentStockTC" prefWidth="130.43838500976562" text="Current Stock" />
+            <TableColumn fx:id="sourceTC" prefWidth="142.1181640625" text="Source" />
+            <TableColumn fx:id="updateDateTC" prefWidth="148.71945190429688" text="Update Date" />
+        </columns>
+      </TableView>
+   </children>
 </AnchorPane>

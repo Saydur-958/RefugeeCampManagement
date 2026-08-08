@@ -1,14 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="faiaz.DistributeFoodViewController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="683.0" prefWidth="771.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="faiaz.DistributeFoodViewController">
+   <children>
+      <TextField fx:id="familyIDTF" layoutX="151.0" layoutY="112.0" />
+      <Label layoutX="77.0" layoutY="117.0" text="Family ID" />
+      <ComboBox fx:id="shelterCB" layoutX="86.0" layoutY="164.0" prefWidth="150.0" promptText="Shelter" />
+      <ComboBox fx:id="roomNoCB" layoutX="296.0" layoutY="164.0" prefWidth="150.0" promptText="Room NO" />
+      <ComboBox fx:id="foodItemCB" layoutX="89.0" layoutY="215.0" prefWidth="150.0" promptText="Food Item" />
+      <ComboBox fx:id="quantityCB" layoutX="294.0" layoutY="215.0" prefWidth="150.0" promptText="Quantity (KG)" />
+      <DatePicker fx:id="dateOfDistributionDP" layoutX="178.0" layoutY="258.0" />
+      <Label layoutX="50.0" layoutY="262.0" text="Date Of Distribution" />
+      <CheckBox fx:id="riceCheckBox" layoutX="185.0" layoutY="320.0" mnemonicParsing="false" text="Rice" />
+      <CheckBox fx:id="lentilsCheckBox" layoutX="296.0" layoutY="320.0" mnemonicParsing="false" text="Lentils" />
+      <CheckBox fx:id="oilCheckBox" layoutX="406.0" layoutY="320.0" mnemonicParsing="false" text="Oil" />
+      <CheckBox fx:id="saltCheckBox" layoutX="493.0" layoutY="320.0" mnemonicParsing="false" text="Salt" />
+      <Label layoutX="71.0" layoutY="319.0" text="Additional Item :">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <TableView fx:id="distributionDataTV" layoutX="-2.0" layoutY="436.0" prefHeight="200.0" prefWidth="772.0">
+        <columns>
+          <TableColumn fx:id="familyIDTC" prefWidth="75.0" text="Family ID" />
+          <TableColumn fx:id="roomTC" prefWidth="75.0" text="Room" />
+            <TableColumn fx:id="shelterTC" prefWidth="75.0" text="Shelter" />
+            <TableColumn fx:id="foodItemTC" prefWidth="75.0" text="Food Item" />
+            <TableColumn fx:id="quantityTC" prefWidth="90.285888671875" text="Quantity(KG)" />
+            <TableColumn fx:id="distributionDateTC" prefWidth="110.02627563476562" text="Distribution Date" />
+            <TableColumn fx:id="riceTC" prefWidth="69.46783447265625" text="Rice" />
+            <TableColumn fx:id="lentilsTC" prefWidth="71.29888916015625" text="Lentils" />
+            <TableColumn fx:id="oilTC" prefWidth="61.20111083984375" text="Oil" />
+            <TableColumn fx:id="saltTC" prefWidth="68.09716796875" text="salt" />
+        </columns>
+      </TableView>
+      <Button layoutX="342.0" layoutY="355.0" mnemonicParsing="false" onAction="#distributeButtonOA" text="Distribute" />
+      <Button layoutX="230.0" layoutY="396.0" mnemonicParsing="false" onAction="#loadDistributionDataButtonOA" prefHeight="26.0" prefWidth="295.0" text="Load Distribution Data" />
+   </children>
 </AnchorPane>

@@ -22,7 +22,7 @@ public class LogInViewController{
     }
 
     @javafx.fxml.FXML
-    public void RefugeeRegistrationOfficerLogInOA(ActionEvent actionEvent) throws IOException{
+    public void RefugeeRegistrationOfficerLogInOA(ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/Saydur/U2G1-RefugeeRegistrationOfficerDashboard-View.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         //Stage stage = new Stage();
@@ -80,7 +80,6 @@ public class LogInViewController{
         } catch (Exception e) {
             e.printStackTrace();
         }
-
     }
 
     @javafx.fxml.FXML
