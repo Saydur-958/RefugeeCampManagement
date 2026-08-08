@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="682.0" prefWidth="821.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="faiaz.ViewNewFamilyAndAssignedShelterController">
+   <children>
+      <Button layoutX="44.0" layoutY="85.0" mnemonicParsing="false" onAction="#loadFamilyInfoFromBinFileButtonOA" prefHeight="26.0" prefWidth="740.0" text="Load Family Info From Binary File" />
+      <TableView fx:id="familyDataBinTableView" layoutX="41.0" layoutY="133.0" prefHeight="200.0" prefWidth="743.0">
+         <columns>
+            <TableColumn fx:id="familyIdBinTC" prefWidth="75.0" text="Family ID" />
+            <TableColumn fx:id="familyHeadBinTC" prefWidth="115.67328643798828" text="Head Of Family" />
+            <TableColumn fx:id="familySizeBinTC" prefWidth="80.27079772949219" text="Family Size" />
+            <TableColumn fx:id="contactNumberBinTC" prefWidth="101.96713256835938" text="Contact Number" />
+            <TableColumn fx:id="prevAddressBinTC" prefWidth="97.35968017578125" text="Previous Adress" />
+            <TableColumn fx:id="dateOfRegBinTC" prefWidth="121.8782958984375" text="Date Of Registration" />
+            <TableColumn fx:id="childElderlyDisabledBinTC" prefWidth="147.6217041015625" text="Child/Elderly/Disabled" />
+         </columns>
+      </TableView>
+      <Button layoutX="41.0" layoutY="384.0" mnemonicParsing="false" onAction="#loadShelterInfoFromBinFileButtonOA" prefHeight="26.0" prefWidth="740.0" text="Load Shelter Info From Binary File" />
+      <TableView fx:id="shelterDataBinTV" layoutX="41.0" layoutY="437.0" prefHeight="200.0" prefWidth="748.0">
+        <columns>
+          <TableColumn fx:id="familyIdShelterBinTC" prefWidth="75.0" text="Family ID" />
+          <TableColumn fx:id="familyHeadShelterBinTC" prefWidth="88.1376953125" text="Head of Family" />
+            <TableColumn fx:id="sizeShelterBinTC" prefWidth="48.862274169921875" text="Size" />
+            <TableColumn fx:id="contactShelterBinTC" prefWidth="78.20428466796875" text="Contact" />
+            <TableColumn fx:id="roomNoShelterBinTC" prefWidth="70.68389892578125" text="RoomNo" />
+            <TableColumn fx:id="assignedShelterShelterBinTC" prefWidth="109.52032470703125" text="Assigned Shelter" />
+            <TableColumn fx:id="reqMedAsstShelterBinTC" prefWidth="166.979736328125" text="Requires Medical  Assistance" />
+            <TableColumn fx:id="dateOfAShelterBinTC" prefWidth="113.36236572265625" text="Date of Assigning" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

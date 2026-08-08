@@ -1,14 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="faiaz.CheckEntitlementViewController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="562.0" prefWidth="747.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="faiaz.CheckEntitlementViewController">
+   <children>
+      <TextField fx:id="familyIDTF" layoutX="145.0" layoutY="70.0" />
+      <Label layoutX="65.0" layoutY="75.0" text="Family ID" />
+      <ComboBox fx:id="shelterCB" layoutX="336.0" layoutY="114.0" prefWidth="150.0" promptText="Shelter" />
+      <ComboBox fx:id="roomCB" layoutX="333.0" layoutY="155.0" prefWidth="150.0" promptText="Room" />
+      <ComboBox fx:id="familyCategoryCB" layoutX="336.0" layoutY="69.0" prefWidth="150.0" promptText="Family Category" />
+      <TextField fx:id="headOfFamilyTF" layoutX="146.0" layoutY="116.0" />
+      <Label layoutX="56.0" layoutY="120.0" text="Head of Family" />
+      <CheckBox fx:id="childOrPregnantCheckbox" layoutX="56.0" layoutY="159.0" mnemonicParsing="false" prefHeight="18.0" prefWidth="116.0" text="Child / Pregnant" />
+      <CheckBox fx:id="disabledOrElderlyCheckBox" layoutX="183.0" layoutY="159.0" mnemonicParsing="false" prefHeight="18.0" prefWidth="116.0" text="Disabled/ Elderly" />
+      <TextField fx:id="entitleAmountTF" layoutX="146.0" layoutY="185.0" />
+      <Label layoutX="47.0" layoutY="190.0" text="Entitled Amount" />
+      <DatePicker fx:id="entitledDateDP" layoutX="461.0" layoutY="186.0" />
+      <Label layoutX="354.0" layoutY="190.0" text="Entitlement Date" />
+      <Button layoutX="296.0" layoutY="239.0" mnemonicParsing="false" onAction="#entitleButtonOnAction" prefHeight="26.0" prefWidth="157.0" text="Entitle " />
+      <Button layoutX="298.0" layoutY="285.0" mnemonicParsing="false" onAction="#loadDataButtonOA" prefHeight="26.0" prefWidth="157.0" text="Load Data" />
+      <TableView fx:id="entitledDataTV" layoutX="-1.0" layoutY="341.0" prefHeight="200.0" prefWidth="750.0">
+        <columns>
+          <TableColumn fx:id="familyIDTC" prefWidth="75.0" text="ID" />
+          <TableColumn fx:id="headOfFamilyTC" prefWidth="90.5160903930664" text="Head Of Family" />
+            <TableColumn fx:id="categoryTC" prefWidth="59.48390197753906" text="Catagory" />
+            <TableColumn fx:id="roomTC" prefWidth="58.19091796875" text="Room" />
+            <TableColumn fx:id="shelterTC" prefWidth="62.309051513671875" text="Shelter" />
+            <TableColumn fx:id="hasChildOPregnantTC" prefWidth="108.73919677734375" text="Child or Pregnant" />
+            <TableColumn fx:id="hasDisabledOrElderlyTC" prefWidth="111.62100219726562" text="Disabled or Elderly" />
+            <TableColumn fx:id="amountEntitled" prefWidth="85.916748046875" text="Amout Entitled" />
+            <TableColumn fx:id="entitledDateTC" prefWidth="98.8468017578125" text="Entitled Date" />
+        </columns>
+      </TableView>
+      <Label contentDisplay="CENTER" layoutX="315.0" layoutY="8.0" prefHeight="43.0" prefWidth="130.0" text="Entitle Food" textAlignment="CENTER">
+         <font>
+            <Font name="Gujarati MT Bold" size="20.0" />
+         </font>
+      </Label>
+   </children>
 </AnchorPane>

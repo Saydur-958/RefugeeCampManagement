@@ -1,14 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="faiaz.RemoveFamilyViewController"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="995.0" prefWidth="746.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="faiaz.RemoveFamilyViewController">
+   <children>
+      <Label layoutX="236.0" layoutY="34.0" text="Remove Family From Shelter">
+         <font>
+            <Font name="Gujarati MT Bold" size="20.0" />
+         </font>
+      </Label>
+      <Button layoutX="297.0" layoutY="115.0" mnemonicParsing="false" onAction="#showAssignedFamilyDataButtonOA" text="ShowAssigned Families Data" />
+      <TableView fx:id="shelterDataBinTV" layoutX="14.0" layoutY="171.0" prefHeight="194.0" prefWidth="717.0">
+         <columns>
+            <TableColumn fx:id="familyIdShelterBinTC" prefWidth="86.78608179092407" text="Family ID" />
+            <TableColumn fx:id="familyHeadShelterBinTC" prefWidth="100.71390533447266" text="Head of Family" />
+            <TableColumn fx:id="sizeShelterBinTC" prefWidth="56.42778015136719" text="Size" />
+            <TableColumn fx:id="contactShelterBinTC" prefWidth="88.35617065429688" text="Contact" />
+            <TableColumn fx:id="roomNoShelterBinTC" prefWidth="101.92727661132812" text="RoomNo" />
+            <TableColumn fx:id="assignedShelterShelterBinTC" prefWidth="142.283447265625" text="Assigned Shelter" />
+            <TableColumn fx:id="dateOfAShelterBinTC" prefWidth="138.5" text="Date of Assigning" />
+         </columns>
+      </TableView>
+      <Label layoutX="46.0" layoutY="392.0" text="Family ID" />
+      <TextField fx:id="familyIDTF" layoutX="149.0" layoutY="388.0" />
+      <TextField fx:id="headOfFamilyTF" layoutX="148.0" layoutY="435.0" />
+      <Label layoutX="45.0" layoutY="439.0" text="Head of Family" />
+      <ComboBox fx:id="shelterCB" layoutX="153.0" layoutY="480.0" prefWidth="150.0" />
+      <Label layoutX="54.0" layoutY="484.0" text="Shelter" />
+      <ComboBox fx:id="roomNoCB" layoutX="151.0" layoutY="517.0" prefWidth="150.0" />
+      <Label layoutX="52.0" layoutY="521.0" text="RoomNo" />
+      <ComboBox fx:id="sizeOfFamilyCB" layoutX="431.0" layoutY="388.0" prefWidth="150.0" />
+      <Label layoutX="332.0" layoutY="392.0" text="Size of Family" />
+      <CheckBox fx:id="leavingPermanentCheckBox" layoutX="417.0" layoutY="435.0" mnemonicParsing="false" text="Family Leaving Permanently" />
+      <CheckBox fx:id="transferedFromShelterCheckBox" layoutX="415.0" layoutY="472.0" mnemonicParsing="false" text="Family Transfered from Shelter" />
+      <Button layoutX="332.0" layoutY="569.0" mnemonicParsing="false" onAction="#removeFamilyDataButtonOA" text="Remove Family" />
+      <TableView fx:id="removedShelterDataBinTV" layoutX="16.0" layoutY="664.0" prefHeight="194.0" prefWidth="717.0">
+         <columns>
+            <TableColumn fx:id="familyIDTC" prefWidth="62.24919891357422" text="Family ID" />
+            <TableColumn fx:id="headOfFamilyTC" prefWidth="94.17755889892578" text="Head of Family" />
+            <TableColumn fx:id="roomNoTC" prefWidth="71.53373718261719" text="RoomNo" />
+            <TableColumn fx:id="shelterTC" prefWidth="93.33763122558594" text="Shelter" />
+            <TableColumn fx:id="leftPermanentlyTC" prefWidth="157.7269287109375" text="Left Permanently" />
+            <TableColumn fx:id="transferShelterTC" prefWidth="99.77310180664062" text="Transfered" />
+            <TableColumn fx:id="dateOfRemovalTC" prefWidth="137.60650634765625" text="Date of Removal" />
+         </columns>
+      </TableView>
+      <Button layoutX="272.0" layoutY="617.0" mnemonicParsing="false" onAction="#loadRemovedFamilyDataFromBinButtonOA" text="Load Removed Family Data From BIn" />
+      <DatePicker fx:id="removalDateDP" layoutX="435.0" layoutY="517.0" />
+      <Label layoutX="332.0" layoutY="522.0" text="Date of Removal" />
+   </children>
 </AnchorPane>
