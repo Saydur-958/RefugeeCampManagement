@@ -20,7 +20,6 @@ module com.rcms.rcms {
     opens com.example.refugeecampmanagement to javafx.fxml;
 
 
-    //opens com.example.refugeecampmanagement.faiaz to javafx.fxml;
 
     exports com.rcms.rcms;
     exports com.rcms.rcms.securityofficer;
@@ -30,5 +29,5 @@ module com.rcms.rcms {
     opens Lamia to javafx.fxml;
     opens faiaz to javafx.fxml;
 
+    opens Saydur to javafx.fxml, javafx.base;
 }
-

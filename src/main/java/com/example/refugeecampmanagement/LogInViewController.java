@@ -33,6 +33,7 @@ public class LogInViewController{
 
     @javafx.fxml.FXML
     public void ReportAndDataAnalysisOfficerLogInOA(ActionEvent actionEvent) {
+
     }
 
     @javafx.fxml.FXML
