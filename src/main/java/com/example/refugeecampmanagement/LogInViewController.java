@@ -1,5 +1,6 @@
 package com.example.refugeecampmanagement;
 
+import Saydur.U1G1_CampAdminDashboardController;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
@@ -25,6 +26,8 @@ public class LogInViewController
         //Stage stage = new Stage();
         Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
         stage.setScene(scene);
+        U1G1_CampAdminDashboardController nc = fxmlLoader.getController();
+
         stage.show();
     }
 

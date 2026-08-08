@@ -1,6 +1,8 @@
 package com.example.refugeecampmanagement;
 
-public abstract class User {
+import java.io.Serializable;
+
+public abstract class User implements Serializable {
     protected int userID;
     protected String name, password, email;
 

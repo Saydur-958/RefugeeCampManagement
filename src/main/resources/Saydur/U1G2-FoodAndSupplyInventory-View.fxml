@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="584.0" prefWidth="811.0" style="-fx-background-color: FDFBF7;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Saydur.U1G2_FoodAndSupplyInventoryController">
+<AnchorPane prefHeight="677.0" prefWidth="1039.0" style="-fx-background-color: FDFBF7;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Saydur.U1G2_FoodAndSupplyInventoryController">
    <children>
       <Text layoutX="108.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Food and Supply Inventory">
          <font>
@@ -73,11 +76,27 @@
             <Font size="18.0" />
          </font>
       </Text>
-      <Button layoutX="594.0" layoutY="309.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="126.0" text="Submit Update" />
-      <Button layoutX="594.0" layoutY="497.0" mnemonicParsing="false" onAction="#U1G2_BackOA" prefHeight="55.0" prefWidth="126.0" text="Back " />
-      <TextField layoutX="605.0" layoutY="127.0" />
-      <TextField layoutX="605.0" layoutY="184.0" />
-      <TextField layoutX="605.0" layoutY="226.0" />
-      <TextField layoutX="605.0" layoutY="263.0" />
+      <Button layoutX="777.0" layoutY="324.0" mnemonicParsing="false" onAction="#SubmitUpdateOA" prefHeight="55.0" prefWidth="126.0" text="Submit Update" />
+      <Button layoutX="863.0" layoutY="619.0" mnemonicParsing="false" onAction="#U1G2_BackOA" prefHeight="32.0" prefWidth="126.0" text="Back " />
+      <TextField fx:id="IncProductTF" layoutX="605.0" layoutY="127.0" />
+      <TextField fx:id="SupplierTF" layoutX="605.0" layoutY="184.0" />
+      <TextField fx:id="PurOrderTF" layoutX="605.0" layoutY="226.0" />
+      <TextField fx:id="RecStaff" layoutX="605.0" layoutY="263.0" />
+      <TableView fx:id="IncomingShipmentTV" layoutX="95.0" layoutY="419.0" prefHeight="200.0" prefWidth="682.0">
+        <columns>
+          <TableColumn fx:id="IncomingProductTC" prefWidth="116.0" text="Incoming Product" />
+          <TableColumn fx:id="SupplierTC" prefWidth="121.0" text="Supplier" />
+            <TableColumn fx:id="PurchaseOrderTC" prefWidth="169.0" text="Purchase Order" />
+            <TableColumn fx:id="RecievingStaffTC" prefWidth="134.0" text="Recieving Staff" />
+            <TableColumn fx:id="IncomingDateTC" prefWidth="141.0" text="Incoming Date" />
+        </columns>
+      </TableView>
+      <Text layoutX="412.0" layoutY="338.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Incoming Date" wrappingWidth="149.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <DatePicker fx:id="IncDateDP" layoutX="580.0" layoutY="323.0" />
+      <Button layoutX="95.0" layoutY="635.0" mnemonicParsing="false" onAction="#LoadTVOA" text="Load" />
    </children>
 </AnchorPane>

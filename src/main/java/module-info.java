@@ -13,5 +13,5 @@ module com.rcms.rcms {
     exports com.rcms.rcms.securityofficer;
     exports com.rcms.rcms.reportanddataanalysisofficer;
     exports com.example.refugeecampmanagement to javafx.graphics;
-    opens Saydur to javafx.fxml;
+    opens Saydur to javafx.fxml, javafx.base;
 }
