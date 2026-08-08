@@ -141,6 +141,36 @@ public class dashboardController
         }
     }
 
+    @javafx.fxml.FXML
+    public void viewPatientInfoButtonOA(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/Lamia/ViewPatientView.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            //Stage stage = new Stage();
+            Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
+    @javafx.fxml.FXML
+    public void appointmentinfoview(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/Lamia/appointmentinfoView.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            //Stage stage = new Stage();
+            Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
     public static class issueprescribedmed {
 
     }

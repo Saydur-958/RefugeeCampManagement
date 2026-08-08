@@ -1,5 +1,6 @@
 package Lamia;
 
+import com.example.refugeecampmanagement.AppendableObjectOutputStream;
 import com.example.refugeecampmanagement.HelloApplication;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -10,7 +11,8 @@ import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 //mport org.w3c.dom.Node;
 //import org.w3c.dom.Node;
-import java.io.IOException;
+import javax.imageio.stream.FileImageOutputStream;
+import java.io.*;
 import java.util.ArrayList;
 
 public class RegisterPatientController {
@@ -25,9 +27,11 @@ public class RegisterPatientController {
     private TextField patientNameTF;
     @FXML
     private TextField patientIDTF;
+    ArrayList<Patient> patientlist ;
 
     @javafx.fxml.FXML
     public void initialize() {
+        patientlist = new ArrayList<Patient>();
     }
 
 
@@ -51,30 +55,67 @@ public class RegisterPatientController {
     }
 
     @FXML
-    public void registerbuttonOA(ActionEvent actionEvent) {
-        String patientId = patientIDTF.getText();
+    public void registerpatientlistOA(ActionEvent actionEvent) {
+        Patient p = new Patient(patientIDTF.getText(), patientNameTF.getText(),
+                Integer.parseInt(ageTF.getText()),genderTF.getText(),bloodgroupTF.getText() );
 
-        String name = patientNameTF.getText();
+        patientlist.add(p);
+//        patientIDTF.clear();
+//        patientNameTF.clear();
 
-        int age = Integer.parseInt(ageTF.getText());
-
-        String gender = genderTF.getText();
-
-        String bloodGroup = bloodgroupTF.getText();
-
-        Patient patient = new Patient(
-                patientId,
-                name,
-                age,
-                gender,
-                bloodGroup);
-
-        ArrayList<Patient> patientList = BinaryFileHelper.read("patients.bin");
-
-        patientList.add(patient);
-
-        BinaryFileHelper.write("patients.bin", patientList);
-
-        System.out.println("Patient Registered Successfully!");
     }
+
+    @FXML
+    public void registerTextfilelistOA(ActionEvent actionEvent) {
+        FileWriter fw = null;
+        try {
+            File f = new File("PatientInfo.txt");
+
+
+            if(f.exists()){
+                fw = new FileWriter(f,true);
+            }
+            else {
+                fw = new FileWriter(f);
+            }
+            String str = "";
+            for (Patient p : patientlist){
+                str+=p.toString("abc");
+            }
+
+            fw.write(str);
+            fw.close();
+        }
+        catch ( Exception e){
+            System.out.println(e.getMessage());
+        }
+    }
+
+    @FXML
+    public void registerbuttonToBinaryOA(ActionEvent actionEvent) {
+        try {
+            File f = new File("PatientInfo.Bin");
+            FileOutputStream fos = null;
+            ObjectOutputStream oos = null;
+            if(f.exists()) {
+                fos = new FileOutputStream(f,true);
+                oos = new AppendableObjectOutputStream(fos);
+            }
+            else {
+                fos = new FileOutputStream(f);
+                oos = new ObjectOutputStream(fos);
+            }
+            for (Patient p : patientlist){
+                oos.writeObject(p);
+            }
+            oos.close();
+
+        } catch (Exception e) {
+
+        }
+
+
+    }
+
+
 }

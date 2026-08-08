@@ -8,11 +8,14 @@
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Lamia.scheduleappointmentController">
    <children>
-      <DatePicker layoutX="139.0" layoutY="59.0" />
-      <TextField layoutX="366.0" layoutY="59.0" />
-      <Label layoutX="155.0" layoutY="28.0" text="appointment date" />
-      <Label layoutX="413.0" layoutY="19.0" text="apointmnet time" />
-      <Button layoutX="262.0" layoutY="124.0" mnemonicParsing="false" text="confirm" />
+      <DatePicker fx:id="appointmentDP" layoutX="115.0" layoutY="84.0" />
+      <TextField fx:id="appointmenttimeTF" layoutX="358.0" layoutY="84.0" />
+      <Label layoutX="146.0" layoutY="55.0" text="appointment date" />
+      <Label layoutX="388.0" layoutY="55.0" text="apointmnet time" />
+      <Button layoutX="262.0" layoutY="124.0" mnemonicParsing="false" onAction="#addtoarray" text="confirm" />
       <Button layoutX="274.0" layoutY="236.0" mnemonicParsing="false" onAction="#backbuttonOA" text="back" />
+      <TextField fx:id="patientIDTF" layoutX="226.0" layoutY="21.0" />
+      <Label layoutX="132.0" layoutY="25.0" text="patient ID" />
+      <Button layoutX="264.0" layoutY="164.0" mnemonicParsing="false" onAction="#addtobinbuttonOA" text="Add to binary" />
    </children>
 </AnchorPane>

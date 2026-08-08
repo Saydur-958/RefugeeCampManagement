@@ -43,4 +43,20 @@ public class Patient implements Serializable {
     public String getBloodGroup() {
         return bloodGroup;
     }
+
+    @Override
+    public String toString() {
+        return "Patient{" +
+                "age=" + age +
+                ", patientId='" + patientId + '\'' +
+                ", name='" + name + '\'' +
+                ", gender='" + gender + '\'' +
+                ", bloodGroup='" + bloodGroup + '\'' +
+                '}';
+    }
+
+    public String toString (String Random){
+        return patientId +","+ age+","+name+","+gender+","+bloodGroup+"\n";
+
+    }
 }

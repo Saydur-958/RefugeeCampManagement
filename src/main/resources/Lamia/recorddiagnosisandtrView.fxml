@@ -10,10 +10,13 @@
       <Label layoutX="167.0" layoutY="77.0" text="diagnosis" />
       <Label layoutX="350.0" layoutY="77.0" text="treatment" />
       <Label layoutX="98.0" layoutY="35.0" text="patient ID" />
-      <TextField layoutX="181.0" layoutY="31.0" />
-      <TextField layoutX="93.0" layoutY="106.0" />
-      <TextField layoutX="304.0" layoutY="106.0" />
-      <Button layoutX="243.0" layoutY="175.0" mnemonicParsing="false" text="save" />
+      <TextField fx:id="patientIDTF" layoutX="181.0" layoutY="31.0" />
+      <TextField fx:id="diagnosisTF" layoutX="93.0" layoutY="106.0" />
+      <TextField fx:id="treatmentTF" layoutX="304.0" layoutY="106.0" />
       <Button layoutX="269.0" layoutY="295.0" mnemonicParsing="false" onAction="#backbuttonOA" text="back" />
+      <Button layoutX="237.0" layoutY="219.0" mnemonicParsing="false" onAction="#savetothearraybuttonOA" text="save to the arraylist" />
+      <Button layoutX="237.0" layoutY="263.0" mnemonicParsing="false" onAction="#savetothebinbuttonOA" text="save to the bin" />
+      <TextField fx:id="prescribedMedTF" layoutX="290.0" layoutY="140.0" />
+      <Label layoutX="140.0" layoutY="144.0" text="Prescribed Med" />
    </children>
 </AnchorPane>

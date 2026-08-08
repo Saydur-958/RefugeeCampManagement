@@ -7,6 +7,8 @@ import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
+import java.io.IOException;
+
 public class ReliefsupplyofficerlogoutController
 {
     @javafx.fxml.FXML
@@ -14,19 +16,15 @@ public class ReliefsupplyofficerlogoutController
     }
 
     @javafx.fxml.FXML
-    public void logoutbuttonOA(ActionEvent actionEvent) {
-        try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/Lamia/reliefsupplyofficerLogoutView.fxml"));
-            Scene scene = new Scene(fxmlLoader.load());
-            //Stage stage = new Stage();
-            Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
-            stage.setScene(scene);
-            stage.show();
+    public void logoutbuttonOA(ActionEvent actionEvent) throws IOException {
 
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("LogIn-View.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        //Stage stage = new Stage();
+        Stage stage = (Stage)((Node)actionEvent.getSource()).getScene().getWindow();
+        stage.setTitle("VasanChor Refugee Camp Management Application");
+        stage.setScene(scene);
+        stage.show();
     }
 
     @javafx.fxml.FXML

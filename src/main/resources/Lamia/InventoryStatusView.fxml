@@ -7,16 +7,14 @@
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Lamia.InventoryStatusController">
    <children>
-      <TableView fx:id="inventorystatusTV" layoutX="3.0" layoutY="83.0" prefHeight="200.0" prefWidth="583.0">
+      <TableView fx:id="inventorystatusTV" layoutX="119.0" layoutY="75.0" prefHeight="200.0" prefWidth="333.0">
         <columns>
-          <TableColumn prefWidth="111.33331298828125" text="Supply Name" />
-          <TableColumn prefWidth="89.33334350585938" text="Category" />
-            <TableColumn prefWidth="107.99996948242188" text="Current Quantity" />
-            <TableColumn prefWidth="146.6666259765625" text="Minimum Threshold" />
-            <TableColumn prefWidth="128.6666259765625" text="Stock Status" />
+          <TableColumn fx:id="supplynameTC" prefWidth="111.33331298828125" text="Supply Name" />
+          <TableColumn fx:id="categoryTC" prefWidth="89.33334350585938" text="Category" />
+            <TableColumn fx:id="currentQuantityTC" prefWidth="130.66664632161456" text="Current Quantity" />
         </columns>
       </TableView>
-      <Button layoutX="243.0" layoutY="294.0" mnemonicParsing="false" onAction="#RefreshButtonOA" text="Refresh" />
+      <Button layoutX="243.0" layoutY="294.0" mnemonicParsing="false" onAction="#addfrombinbuttonOA" text="addfrombin" />
       <Button layoutX="245.0" layoutY="338.0" mnemonicParsing="false" onAction="#BackButtonOA" text="Back" />
    </children>
 </AnchorPane>

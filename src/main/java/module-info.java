@@ -15,6 +15,9 @@ module com.example.refugeecampmanagement {
 //    requires com.example.refugeecampmanagement;
 //    requires com.example.refugeecampmanagement;
 //    requires com.example.refugeecampmanagement;
+//    requires com.example.refugeecampmanagement;
+//    requires com.example.refugeecampmanagement;
+//    requires com.example.refugeecampmanagement;
 //   requires com.example.refugeecampmanagement;
 //    requires com.example.refugeecampmanagement;
 
@@ -30,5 +33,5 @@ module com.example.refugeecampmanagement {
     exports com.rcms.rcms.reportanddataanalysisofficer;
     exports com.example.refugeecampmanagement to javafx.graphics;
     opens Saydur to javafx.fxml;
-    opens Lamia to javafx.fxml;
+    opens Lamia to javafx.fxml, javafx.base;
 }
